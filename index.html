@@ -17,12 +17,15 @@
 <p class="lang"><a href="#en">English</a> · <a href="#it">Italiano</a></p>
 
 <h1 id="en">RTSPDroid Privacy Policy</h1>
-<p class="date">Effective December 2, 2026</p>
+<p class="date">Effective December 8, 2026</p>
 
 <p>RTSPDroid is an app by noderix (Jacopo C., "I" or "me") that turns a phone into an IP camera: it starts an RTSP server on the device that streams the camera image to the devices the user connects on their own network.</p>
 
 <h2>Data the app accesses</h2>
 <p>The app uses the camera and, if the user allows it, the microphone only after the user grants permission and presses Start. Images and sound are compressed on the phone and sent directly to the clients connecting to the address shown in the app, usually a PC or a recorder on the same local network. Sound can be turned off at any time during streaming: the microphone is then released. If microphone permission is denied, only video is streamed. While streaming, a notification stays visible showing that the camera (and microphone) is in use and letting the user mute the sound or stop the stream.</p>
+
+<h2>Network discovery and RTSPViewer</h2>
+<p>While streaming, the app announces itself on the local network (mDNS) with the phone model name, so viewer apps can find it. A viewer that knows the stream address (and the credentials, if enabled) can also read the phone's battery level, charging state, battery temperature and streaming statistics. The pairing QR code shown in the app contains the stream address and, if authentication is enabled, the username and password. None of this leaves the local network.</p>
 
 <h2>What I don't do</h2>
 <p>I do not receive, store, see or hear the images or the sound: the app has no servers, accounts, ads, usage analytics or tracking libraries. No video or audio is saved on the phone. No data is sold or shared with third parties.</p>
@@ -51,12 +54,15 @@
 <hr>
 
 <h1 id="it">Informativa sulla privacy di RTSPDroid</h1>
-<p class="date">In vigore dal 2 dicembre 2026</p>
+<p class="date">In vigore dall'8 dicembre 2026</p>
 
 <p>RTSPDroid è un'app di noderix (Jacopo C., di seguito «io») che trasforma il telefono in una telecamera IP: avvia sul dispositivo un server RTSP che trasmette le immagini della fotocamera ai dispositivi che l'utente collega sulla propria rete.</p>
 
 <h2>Dati a cui accede l'app</h2>
 <p>L'app usa la fotocamera e, se l'utente lo consente, il microfono solo dopo che l'utente ha concesso i permessi e premuto Avvia. Immagini e suono vengono compressi sul telefono e inviati direttamente ai client che si collegano all'indirizzo mostrato nell'app, di norma un PC o un registratore sulla stessa rete locale. Il suono si può disattivare in qualsiasi momento durante la trasmissione: il microfono viene rilasciato. Se il permesso del microfono è negato, si trasmette solo il video. Durante la trasmissione resta visibile una notifica che indica che la fotocamera (e il microfono) sono in uso e permette di disattivare il suono o fermare lo streaming.</p>
+
+<h2>Ricerca in rete e RTSPViewer</h2>
+<p>Durante la trasmissione l'app si annuncia sulla rete locale (mDNS) con il nome del modello del telefono, così le app di visione la trovano. Un'app di visione che conosce l'indirizzo dello stream (e le credenziali, se attive) può leggere anche livello e stato di carica della batteria, temperatura della batteria e statistiche dello streaming. Il QR di abbinamento mostrato nell'app contiene l'indirizzo dello stream e, se l'autenticazione è attiva, utente e password. Nulla di tutto questo esce dalla rete locale.</p>
 
 <h2>Cosa non faccio</h2>
 <p>Non ricevo, non conservo, non vedo e non ascolto immagini e suono: l'app non ha server, account, pubblicità, statistiche d'uso o librerie di tracciamento. Nessun video o audio viene salvato sul telefono. Nessun dato viene venduto o ceduto a terzi.</p>
